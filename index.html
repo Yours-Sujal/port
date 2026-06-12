@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujal Parikh | Forest Portfolio</title>
+    
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Preload background images to prevent decoding lag on theme toggle -->
+    <link rel="preload" href="./assets/day.png" as="image">
+    <link rel="preload" href="./assets/night.png" as="image">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HIGH PERFORMANCE CANVAS FOR AMBIENT PARTICLES -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- CONTROL HEADER (Top of screen) -->
+    <header class="control-header">
+        <!-- Audio system toggle button -->
+        <button id="audioToggle" class="control-btn" aria-label="Toggle Ambiance Audio">
+            <span class="icon">🔇</span>
+            <span class="label">Ambiance Off</span>
+        </button>
+
+        <!-- DAY NIGHT TOGGLE -->
+        <button id="themeToggle" class="control-btn" aria-label="Toggle Day/Night Mode">🌙</button>
+    </header>
+
+    <!-- DAY BACKGROUND -->
+    <div class="bg day-bg"></div>
+
+    <!-- NIGHT BACKGROUND -->
+    <div class="bg night-bg"></div>
+
+    <!-- MAIN FOREST CONTAINER -->
+    <div class="forest">
+
+        <!-- LEFT TREE (hangers positioned absolute inside .forest) -->
+        <nav class="tree left-tree">
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board selected" data-panel="home" aria-label="Open Home Panel">Home</button>
+            </div>
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board" data-panel="about" aria-label="Open About Panel">About</button>
+            </div>
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board" data-panel="skills" aria-label="Open Skills Panel">Skills</button>
+            </div>
+        </nav>
+
+        <!-- CENTRAL FIXED CONTENT WINDOW -->
+        <main id="contentWindow" class="content-window">
+            <!-- Glowing background aura in center -->
+            <div class="glowing-moss-ring"></div>
+            
+            <div class="panels-wrapper">
+                <!-- HOME PANEL (Active by default) -->
+                <article id="panel-home" class="panel active">
+                    <h1 class="welcome-title">Sujal Parikh</h1>
+                    <p class="welcome-subtitle">Full-Stack & App Developer</p>
+                    <div class="panel-body">
+                        <p class="lead-text">Welcome to my clearing in the digital forest. I build beautiful, highly interactive, and structurally sound digital spaces.</p>
+                        <p>I blend creative animations and rich visual design with reliable, clean code. I focus on creating memorable experiences that bridge technology and design.</p>
+                        <div class="cta-container">
+                            <button class="cta-button" onclick="openPanel('project')">Explore Creations</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ABOUT PANEL -->
+                <article id="panel-about" class="panel">
+                    <h2 class="panel-title">The Explorer's Tale</h2>
+                    <div class="panel-body">
+                        <div class="profile-section">
+                            <div class="avatar-box">
+                                <span class="avatar-icon">🌳</span>
+                            </div>
+                            <p class="profile-bio">I am a dedicated Full-Stack & App Developer who enjoys building robust backend systems and seamless, beautiful mobile and web applications. I focus on creating performance-driven and reliable digital solutions.</p>
+                        </div>
+                        
+                        <h3 class="section-subtitle">My Journey</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-date">2026 - Present</span>
+                                <h4 class="timeline-title">B.Tech Aspirant</h4>
+                                <p class="timeline-desc">Currently searching for a college to pursue a Bachelor of Technology (B.Tech) in Information Technology to further advance my engineering skills.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-date">2023 - 2026</span>
+                                <h4 class="timeline-title">3-Year IT Diploma College</h4>
+                                <p class="timeline-desc">Successfully completed a 3-year college diploma course, building a solid foundation in core software development, database design, and systems engineering.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-date">June 2022 - March 2023</span>
+                                <h4 class="timeline-title">Secondary School Certificate (10th)</h4>
+                                <p class="timeline-desc">Completed 10th-grade schooling, graduating with a high score of 79%.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SKILLS PANEL -->
+                <article id="panel-skills" class="panel">
+                    <h2 class="panel-title">Tools of the Craft</h2>
+                    <div class="panel-body">
+                        <p class="skills-intro">Over the years, I've gathered tools and technologies to sculpt responsive, modern, and accessible software. Here is my primary toolkit:</p>
+                        
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h3>Core & Web</h3>
+                                <ul class="skill-list">
+                                    <li><span class="skill-name">HTML, CSS & JS (Frontend)</span> <div class="skill-bar"><div class="fill" style="width: 95%;"></div></div></li>
+                                    <li><span class="skill-name">PHP & MySQL (Full Stack)</span> <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div></li>
+                                    <li><span class="skill-name">Computer Languages (C)</span> <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h3>App & Backend</h3>
+                                <ul class="skill-list">
+                                    <li><span class="skill-name">Flutter & Dart (Mobile App)</span> <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div></li>
+                                    <li><span class="skill-name">Firebase & Auth</span> <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div></li>
+                                    <li><span class="skill-name">REST APIs</span> <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div></li>
+                                </ul>
+                            </div>
+
+                            <div class="skill-category">
+                                <h3>Tools & Platforms</h3>
+                                <ul class="skill-list">
+                                    <li><span class="skill-name">Git & GitHub</span> <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div></li>
+                                    <li><span class="skill-name">VS Code & Android Studio</span> <div class="skill-bar"><div class="fill" style="width: 85%;"></div></div></li>
+                                    <li><span class="skill-name">Firebase Console & XAMPP</span> <div class="skill-bar"><div class="fill" style="width: 80%;"></div></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PROJECT PANEL -->
+                <article id="panel-project" class="panel">
+                    <h2 class="panel-title">Enchanted Creations</h2>
+                    <div class="panel-body">
+                        <div class="projects-grid">
+                            <div class="project-card">
+                                <div class="project-header">
+                                    <span class="project-tag">Freelance Web App</span>
+                                    <h4>SkillBridge</h4>
+                                </div>
+                                <p class="project-desc">A full-stack freelancing platform where clients can post projects with budgets, enabling users to log in, browse open works, and easily apply for gigs.</p>
+                                <div class="project-tech">
+                                    <span>PHP</span>
+                                    <span>MySQL</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-header">
+                                    <span class="project-tag">Mobile App</span>
+                                    <h4>BumperOffer</h4>
+                                </div>
+                                <p class="project-desc">A premium cross-platform e-commerce app with category-based shopping, dynamic cart controls, order tracking, and user profile management.</p>
+                                <div class="project-tech">
+                                    <span>Flutter</span>
+                                    <span>Dart</span>
+                                    <span>Provider</span>
+                                    <span>Motion Tab Bar</span>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <div class="project-header">
+                                    <span class="project-tag">Mobile App</span>
+                                    <h4>GhostRoom</h4>
+                                </div>
+                                <p class="project-desc">A fun and anonymous social app where users get funny random ghost usernames, post according to their moods, comment on posts, and participate in 1-to-1 or group chats.</p>
+                                <div class="project-tech">
+                                    <span>Flutter</span>
+                                    <span>Dart</span>
+                                    <span>Android Studio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- RESUME PANEL -->
+                <article id="panel-resume" class="panel">
+                    <h2 class="panel-title">Scroll of Experience</h2>
+                    <div class="panel-body">
+                        <p class="resume-intro">Below is a summary of my academic and career background. You can download the complete scroll in PDF format using the link below.</p>
+                        
+                        <div class="resume-block">
+                            <h3>Education</h3>
+                            <div class="resume-item">
+                                <h4>Bachelor of Technology (B.Tech) in Information Technology</h4>
+                                <span class="resume-meta">Pursuing / Admission Ongoing | 2026 - Present</span>
+                                <p>Preparing to pursue a B.Tech degree to deepen software engineering concepts, database management, and full-stack architecture.</p>
+                            </div>
+                            <div class="resume-item">
+                                <h4>Diploma in Information Technology</h4>
+                                <span class="resume-meta">Technical Education Board | Class of 2026</span>
+                                <p>Successfully completed a 3-year college diploma course, building a solid foundation in core software development, database design, and systems engineering.</p>
+                            </div>
+                            <div class="resume-item">
+                                <h4>Secondary School Certificate (10th)</h4>
+                                <span class="resume-meta">State Board | Class of 2023</span>
+                                <p>Graduated secondary schooling with a high score of 79%, with a strong focus on mathematics and science foundations.</p>
+                            </div>
+                        </div>
+
+                        <div class="resume-block">
+                            <h3>Key Achievements</h3>
+                            <ul class="achievements-list">
+                                <li>Certified by Tech Verse in collaboration with Google Developers Groups.</li>
+                                <li>Completed professional certification course in Web Development.</li>
+                            </ul>
+                        </div>
+
+                        <div class="cta-container">
+                            <a href="Sujal-Parikh.pdf" download="Sujal-Parikh.pdf" class="cta-button download-btn" id="downloadResume">
+                                📥 Download Full Resume (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CONTACT PANEL -->
+                <article id="panel-contact" class="panel">
+                    <h2 class="panel-title">Send a Carrier Pigeon</h2>
+                    <div class="panel-body">
+                        <p class="contact-intro">Have an exciting project in mind, want to discuss web styling, or just say hello? Fill out this letter, and it will drift my way.</p>
+                        
+                        <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label for="contact-name">Your Name</label>
+                                <input type="text" id="contact-name" name="name" required placeholder="Sujal's Guest">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Your Email</label>
+                                <input type="email" id="contact-email" name="email" required placeholder="guest@woodland.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Your Message</label>
+                                <textarea id="contact-message" name="message" rows="4" required placeholder="Type your thoughts here..."></textarea>
+                            </div>
+                            <button type="submit" class="cta-button submit-btn">Send Message</button>
+                        </form>
+                        
+                        <div id="formFeedback" class="form-feedback hidden"></div>
+
+                        <div class="social-links">
+                            <a href="github.com/Yours-Sujal" target="_blank" rel="noopener" aria-label="GitHub Profile">🐙 GitHub</a>
+                            <a href="http://www.linkedin.com/in/sujal-parikh" target="_blank" rel="noopener" aria-label="LinkedIn Profile">💼 LinkedIn</a>
+                            <a href="mailto:parikhsujal1@gmail.com" aria-label="Send Direct Email">📧Email</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <!-- RIGHT TREE -->
+        <nav class="tree right-tree">
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board" data-panel="project" aria-label="Open Project Panel">Project</button>
+            </div>
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board" data-panel="resume" aria-label="Open Resume Panel">Resume</button>
+            </div>
+            <div class="hanger">
+                <div class="rope"></div>
+                <button class="board" data-panel="contact" aria-label="Open Contact Panel">Contact</button>
+            </div>
+        </nav>
+
+    </div>
+
+    <!-- Toast container for notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
