@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Sujal Parikh | Full-Stack & Flutter App Developer</title>
+    <meta name="description" content="Professional cyber-futuristic portfolio of Sujal Parikh, a skilled Full-Stack & Flutter App Developer specializing in custom cross-platform applications and web platforms.">
+    <meta name="keywords" content="Sujal Parikh, Full-Stack Developer, Flutter Developer, App Developer, Cyber Portfolio, Software Engineer, PHP, MySQL, Dart, Firebase">
+    <meta name="author" content="Sujal Parikh">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sujal Parikh | Full-Stack & Flutter App Developer">
+    <meta property="og:description" content="Explore projects, skills, and academic background of Sujal Parikh.">
+    <meta property="og:image" content="assets/developer_avatar.png">
+
+    <!-- Google Fonts for futuristic look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="dark-theme">
+    <!-- Interactive Coding Canvas Backdrop -->
+    <canvas id="techCanvas"></canvas>
+
+    <!-- Floating Cyber Glow Blobs -->
+    <div class="cyber-blob blob-cyan"></div>
+    <div class="cyber-blob blob-purple"></div>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="navLogo">
+                <span class="cyber-bracket">&lt;</span>SUJAL<span class="cyber-highlight">.DEV</span><span class="cyber-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#project" class="nav-link" data-section="project">Project</a>
+                <a href="#resume" class="nav-link" data-section="resume">Resume</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+
+                <!-- Mobile Menu Hamburger -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- 1. HOME SECTION -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="cyber-status">
+                        <span class="pulse-cyan"></span>
+                        <code>SYSTEM_ONLINE = true</code>
+                    </div>
+                    <h1 class="hero-title">Sujal Parikh</h1>
+                    <h2 class="hero-subtitle">SYSTEMS &lt;<span id="typewriter"></span><span class="typewriter-cursor">|</span>&gt;</h2>
+                    <p class="hero-desc">
+                        Welcome to my clearing in the digital forest. I build beautiful, highly interactive, and structurally sound digital spaces. I blend creative animations and rich visual design with reliable, clean code. I focus on creating memorable experiences that bridge technology and design.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#project" class="btn btn-cyber" id="heroExploreBtn">Explore Creations</a>
+                        <a href="Sujal-Parikh.pdf" download="Sujal-Parikh.pdf" class="btn btn-outline-cyber download-resume-btn" id="heroDownloadBtn">
+                            <span>Get Resume (PDF)</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-container">
+                    <div class="cyber-avatar-wrapper">
+                        <div class="cyber-ring-outer"></div>
+                        <div class="cyber-ring-inner"></div>
+                        <img src="assets/developer_avatar.png" alt="Sujal Parikh Avatar" class="cyber-avatar" id="profileImg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// IDENTITY</span>
+                    <h2 class="section-title">The Developer's Journey</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-cyber-card cyber-card">
+                        <p class="about-bio-highlight">
+                            Specializing in cross-platform mobile apps (Flutter/Dart) and robust full-stack web applications.
+                        </p>
+                        <p class="about-bio-text">
+                            I enjoy designing scalable backends and crafting responsive frontends. I focus on developing clean, secure, and maintainable codebases that bridge user-centric design with robust system engineering.
+                        </p>
+                    </div>
+
+                    <!-- Academic Timeline inside About -->
+                    <div class="journey-timeline">
+                        <div class="timeline-glow-line"></div>
+                        
+                        <div class="timeline-row right">
+                            <div class="timeline-glow-dot"></div>
+                            <div class="timeline-cyber-card cyber-card">
+                                <span class="t-date">2026 - Present</span>
+                                <h3 class="t-title">B.Tech Information Technology (Incoming)</h3>
+                                <p class="t-desc">Preparing to enroll in a Bachelor of Technology (B.Tech) program in IT to further specialize in software engineering, cloud architecture, and systems development.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-row left">
+                            <div class="timeline-glow-dot"></div>
+                            <div class="timeline-cyber-card cyber-card">
+                                <span class="t-date">2023 - 2026</span>
+                                <h3 class="t-title">3-Year IT Diploma College</h3>
+                                <p class="t-desc">Successfully completed a 3-year college diploma course, building a solid foundation in core software development, database design, and systems engineering.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-row right">
+                            <div class="timeline-glow-dot"></div>
+                            <div class="timeline-cyber-card cyber-card">
+                                <span class="t-date">June 2022 - March 2023</span>
+                                <h3 class="t-title">Secondary School Certificate (SSC)</h3>
+                                <p class="t-desc">Graduated secondary schooling under State Board, securing a 79% aggregate score.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS SECTION -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// INVENTORY</span>
+                    <h2 class="section-title">Tools of the Craft</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <p class="skills-intro-text">
+                    Over the years, I've gathered tools and technologies to sculpt responsive, modern, and accessible software. Here is my primary toolkit:
+                </p>
+
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skill-cyber-card cyber-card">
+                        <div class="skill-category-header">
+                            <span class="skill-icon">🌐</span>
+                            <h3>Core & Web</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>HTML, CSS & JS (Frontend)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>PHP & MySQL (Full Stack)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>Computer Languages (C)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="skill-cyber-card cyber-card">
+                        <div class="skill-category-header">
+                            <span class="skill-icon">📱</span>
+                            <h3>App & Backend</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>Flutter & Dart (Mobile App)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>Firebase & Auth</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>REST APIs</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="skill-cyber-card cyber-card">
+                        <div class="skill-category-header">
+                            <span class="skill-icon">⚙️</span>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>Git & GitHub</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>VS Code & Android Studio</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-labels">
+                                    <span>Firebase Console & XAMPP</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="track"><div class="fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECT SECTION -->
+        <section id="project" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// CREATIONS</span>
+                    <h2 class="section-title">Featured Engineering Builds</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-cyber-card cyber-card">
+                        <div class="project-card-header">
+                            <div class="project-card-badge">Freelance Web App</div>
+                            <h3 class="project-card-title">SkillBridge</h3>
+                        </div>
+                        <div class="project-card-body">
+                            <p class="project-card-desc">
+                                A full-stack freelancing platform where clients can post projects with budgets, enabling users to log in, browse open works, and easily apply for gigs.
+                            </p>
+                            <div class="project-card-tech">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Tailwind CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://github.com/Yours-Sujal" target="_blank" rel="noopener" class="project-card-link" id="projLink1">
+                                <span>GET_CODEBASE</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-cyber-card cyber-card">
+                        <div class="project-card-header">
+                            <div class="project-card-badge">Mobile App</div>
+                            <h3 class="project-card-title">BumperOffer</h3>
+                        </div>
+                        <div class="project-card-body">
+                            <p class="project-card-desc">
+                                A premium cross-platform e-commerce app with category-based shopping, dynamic cart controls, order tracking, and user profile management.
+                            </p>
+                            <div class="project-card-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Provider</span>
+                                <span>Motion Tab Bar</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://github.com/Yours-Sujal" target="_blank" rel="noopener" class="project-card-link" id="projLink2">
+                                <span>GET_SOURCE</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-cyber-card cyber-card">
+                        <div class="project-card-header">
+                            <div class="project-card-badge">Mobile App</div>
+                            <h3 class="project-card-title">GhostRoom</h3>
+                        </div>
+                        <div class="project-card-body">
+                            <p class="project-card-desc">
+                                A fun and anonymous social app where users get funny random ghost usernames, post according to their moods, comment on posts, and participate in 1-to-1 or group chats.
+                            </p>
+                            <div class="project-card-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Android Studio</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <a href="https://github.com/Yours-Sujal" target="_blank" rel="noopener" class="project-card-link" id="projLink3">
+                                <span>GET_REPOSITORY</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. RESUME SECTION -->
+        <section id="resume" class="resume-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// EDUCATION</span>
+                    <h2 class="section-title">Academic & Career Roadmap</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <p class="resume-intro-text">
+                    Below is a summary of my academic and career background. You can download the complete scroll in PDF format using the link below.
+                </p>
+
+                <div class="resume-grid">
+                    <!-- Education logs -->
+                    <div class="resume-block-card cyber-card">
+                        <h3>Education Background</h3>
+                        <div class="resume-list">
+                            <div class="resume-log-item">
+                                <h4>Bachelor of Technology (B.Tech) in Information Technology</h4>
+                                <span class="resume-meta-info">Pursuing / Admission Ongoing | 2026 - Present</span>
+                                <p>Preparing to pursue a B.Tech degree to deepen software engineering concepts, database management, and full-stack architecture.</p>
+                            </div>
+                            <div class="resume-log-item">
+                                <h4>Diploma in Information Technology</h4>
+                                <span class="resume-meta-info">Technical Education Board | Class of 2026</span>
+                                <p>Successfully completed a 3-year college diploma course, building a solid foundation in core software development, database design, and systems engineering.</p>
+                            </div>
+                            <div class="resume-log-item">
+                                <h4>Secondary School Certificate (10th)</h4>
+                                <span class="resume-meta-info">State Board | Class of 2023</span>
+                                <p>Graduated secondary schooling with a high score of 79%, with a strong focus on mathematics and science foundations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="resume-block-card cyber-card">
+                        <h3>Key Achievements</h3>
+                        <ul class="cyber-achievements-list">
+                            <li>Certified by Tech Verse in collaboration with Google Developers Groups.</li>
+                            <li>Completed professional certification course in Web Development.</li>
+                        </ul>
+
+                        <div class="download-trigger-area">
+                            <a href="Sujal-Parikh.pdf" download="Sujal-Parikh.pdf" class="btn btn-cyber download-resume-btn" id="resumeDownloadBtn">
+                                📥 Download Full Resume (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// COMMUNICATE</span>
+                    <h2 class="section-title">Establish Connection</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-methods">
+                        <a href="mailto:parikhsujal1@gmail.com" class="method-cyber-card cyber-card" id="mailLink">
+                            <span class="m-icon">📧</span>
+                            <div class="m-text">
+                                <span class="m-title">EMAIL_LOG</span>
+                                <span class="m-val">parikhsujal1@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sujal-parikh" target="_blank" rel="noopener" class="method-cyber-card cyber-card" id="linkedinLink">
+                            <span class="m-icon">💼</span>
+                            <div class="m-text">
+                                <span class="m-title">LINKEDIN_PORT</span>
+                                <span class="m-val">linkedin.com/in/sujal-parikh</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Yours-Sujal" target="_blank" rel="noopener" class="method-cyber-card cyber-card" id="githubLink">
+                            <span class="m-icon">🐙</span>
+                            <div class="m-text">
+                                <span class="m-title">GITHUB_PORT</span>
+                                <span class="m-val">github.com/Yours-Sujal</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Cyber Form without Subject -->
+                    <div class="contact-form-wrapper cyber-card">
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                            <p class="contact-intro-form">
+                                Have an exciting project in mind, want to discuss web styling, or just say hello? Fill out this letter, and it will drift my way.
+                            </p>
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="contactName">&lt;INPUT_NAME&gt;</label>
+                                    <input type="text" id="contactName" name="name" required placeholder="Sujal's Guest">
+                                    <span class="error-msg" id="nameError">Field required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">&lt;INPUT_EMAIL&gt;</label>
+                                    <input type="email" id="contactEmail" name="email" required placeholder="guest@woodland.com">
+                                    <span class="error-msg" id="emailError">Valid email required</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">&lt;INPUT_MESSAGE&gt;</label>
+                                <textarea id="contactMessage" name="message" rows="5" required placeholder="Type your thoughts here..."></textarea>
+                                <span class="error-msg" id="messageError">Field required</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-cyber submit-btn" id="contactSubmitBtn">
+                                <span>Send Message</span>
+                                <svg class="spinner hidden" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                            </button>
+                        </form>
+                        <div id="feedbackAlert" class="feedback-alert hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Sujal Parikh. Systems operational.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Yours-Sujal" target="_blank" rel="noopener">GITHUB</a>
+                <a href="https://www.linkedin.com/in/sujal-parikh" target="_blank" rel="noopener">LINKEDIN</a>
+                <a href="mailto:parikhsujal1@gmail.com">EMAIL</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
